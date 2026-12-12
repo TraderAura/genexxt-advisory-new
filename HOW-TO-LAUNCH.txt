@@ -1,0 +1,44 @@
+GENEXXT ADVISORY - NEW WEBSITE: HOW TO LAUNCH (no technical skill needed)
+
+WHAT IS IN THIS FOLDER
+  index.html ........ Home page
+  about.html, ifsc-services.html, nano-green-technology.html,
+  esg-carbon-tokenisation.html, services.html, team.html, contact.html
+  assets/ ........... pictures, styles and scripts (keep this folder together with the pages)
+  sitemap.xml, robots.txt, 404.html, .htaccess ... help Google find the site
+
+STEP 1 - BEFORE YOU UPLOAD (2 minutes)
+  Open assets/js/site-config.js in Notepad. Check phone, email and address.
+  The email info@genexxtadvisory.com is a placeholder: replace it with your real one.
+  Save the file.
+
+STEP 2 - BACK UP THE OLD SITE
+  In your hosting control panel (cPanel / File Manager), download or rename the
+  current public_html folder contents so you can go back if needed.
+
+STEP 3 - UPLOAD
+  Log in to hosting > File Manager > open the website's main folder (usually public_html).
+  Delete or move the old site files, then Upload ALL files and folders from this package
+  (keep .htaccess; if you cannot see it, turn on "Show hidden files").
+  If the old site is WordPress: deactivate it first or remove its files, otherwise its
+  own index.php may load instead of the new index.html.
+  Easiest way: upload the ZIP into public_html and use "Extract".
+
+STEP 4 - CHECK
+  Visit www.genexxtadvisory.com on your phone and computer. Click every menu item.
+  Open the Contact page and send a test enquiry.
+
+STEP 5 - HELP GOOGLE FIND YOU
+  Go to search.google.com/search-console, add www.genexxtadvisory.com, and submit
+  https://www.genexxtadvisory.com/sitemap.xml
+  Create / update your Google Business Profile and LinkedIn page with the same name,
+  phone and website.
+
+CONTACT FORM
+  By default it opens the visitor's email app with the message ready.
+  To receive enquiries directly, make a free form at formspree.io and paste its link
+  into "formEndpoint" in assets/js/site-config.js.
+
+SMALL CHANGES LATER
+  Team photos: replace files in assets/img/team (keep the same file names).
+  Wording: open any .html page in Notepad, find the text, edit it, save and upload.
