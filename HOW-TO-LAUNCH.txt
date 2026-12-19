@@ -9,7 +9,7 @@ WHAT IS IN THIS FOLDER
 
 STEP 1 - BEFORE YOU UPLOAD (2 minutes)
   Open assets/js/site-config.js in Notepad. Check phone, email and address.
-  The email info@genexxtadvisory.com is a placeholder: replace it with your real one.
+  The email genexxtadvisory@gmail.com / genexxtgroup@gmail.com is a placeholder: replace it with your real one.
   Save the file.
 
 STEP 2 - BACK UP THE OLD SITE

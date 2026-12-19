@@ -9,7 +9,7 @@ window.GENEXXT = {
   phoneDisplay: "+91 96870 95872",
   phoneDial:    "+919687095872",
   whatsapp:     "919687095872",           // country code + number, no + or spaces
-  email:        "genexxtadvisory@gmail.com / genexxtgroup@gmail.com", // <-- PLEASE CONFIRM this address
+  email:        "genexxtadvisory@gmail.com / genexxtgroup@gmail.com / genexxtgroup@gmail.com", // <-- PLEASE CONFIRM this address
   location:     "GIFT City (IFSC) and Gujarat, India", // <-- add full office address here
   website:      "www.genexxtadvisory.com",
   linkedin:     "",                        // paste your LinkedIn page link, or leave empty
